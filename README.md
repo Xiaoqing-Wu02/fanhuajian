@@ -1,10 +1,10 @@
-# 薛氏翻花笺 V2.7 · 群贤雅集
+# 薛氏翻花笺 V2.8 · 群贤雅集
 
 手机优先的古典诗词配对游戏。打开 `index.html` 即可运行；GitHub Pages 部署后可把链接发给朋友。
 
 ## 诗词库
 
-当前共 5942 组不重复诗句配对、23 个专场。每局从所选专场的完整题库随机抽取：初识 6 组、雅集 13 组、问道 18 组，不重复抽取相同句子。
+当前共 8192 组不重复诗句配对、30 个专场。每局从所选专场的完整题库随机抽取：初识 6 组、雅集 13 组、问道 18 组，不重复抽取相同句子。
 
 - 李贺：956 组，来源卷次共整理 188 首。
 - 李商隐：2449 组，来源卷次共整理 550 首。
@@ -50,9 +50,43 @@ THE SOFTWARE.
 - 同句配对或上下句配对；对句模式仅允许同组不同句。
 - 牌阵使用确定性随机种子，同一挑战码生成同一牌序。
 - 随机约束发牌保证开场有一组普通上下句可配，并存在至少一条清台路径；玩家任意操作仍可能陷入僵局。
-- 诗词库或发牌规则更新后挑战码版本变更为 FH10，旧版本挑战码不兼容。
+- 诗词库或发牌规则更新后挑战码版本变更为 FH11，旧版本挑战码不兼容。
 - 暂无云端排行榜，战报可手动分享。
 
 V2.5 曾通过 6,900 组发牌模拟。V2.6 验证王安石和混合题库在三档难度、100 个种子下的 600 组抽样：组数、同局句子去重和随机种子确定性均通过；发牌逻辑未改动，未重跑完整清台模拟或手机实测。
 
 V2.7 另完成 600 组王安石及混合题库抽样测试（三档难度各 100 个种子），检查组数、同局诗句去重和确定性；未重跑完整清台模拟或手机实测。新增文本沿用《全宋诗》及 OpenCC 转换，未逐字校勘。
+
+## V2.8 山谷、香山与汉魏六朝
+
+- 黄庭坚 551 组（新增 480），包含《冲雪宿新寨忽忽不乐》两联；倾向山水、怀人、幽默、闲适。
+- 白居易 553 组（新增 420），偏向悼念、思友、爱情、离别、衰老。
+- 汉魏六朝总集 1415 组；新增七个专场：汉乐府 160、古诗十九首 123、建安风骨 250、魏晋诗 260、南朝乐府 200、北朝民歌 83、南北朝文人诗 340 组。专场允许交集，混合题库按诗句配对去重。
+- 黄庭坚、白居易取自 chinese-poetry/chinese-poetry 宋诗 55000–58000、唐诗 21000–24000 JSON；汉魏六朝取自 [Werneror/Poetry](https://github.com/Werneror/Poetry)（MIT）的汉、魏晋、南北朝 CSV，北朝民歌补充[《乐府诗集》卷二十五](https://www.shidianguji.com/book/SBCK309/chapter/SBCK309_207)及《敕勒歌》。按作者、篇名、传统歌辞名称归类，自动筛选优先情感、意象，未逐句校勘，可能有异文和题署争议。
+- V2.8 3300 组抽样验证通过（三档难度、100 随机种子、11 个更新专场）；未重跑完整清台模拟或手机实测。
+
+Werneror/Poetry 原始许可声明：
+
+```text
+MIT License
+
+Copyright (c) 2018 Werner
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
